@@ -1,41 +1,40 @@
-# python_projects
-🐍 A collection of Python projects, scripts, experiments, and programming challenges.
-# 🐍 Python Projects
+# 🔐 Python Login Authentication System
 
-Welcome to my Python Projects repository!
+A simple login authentication system built with Python.
 
-This repository contains my Python programming projects, scripts, experiments, and coding challenges as I continue learning and improving my programming skills.
+## Features
 
-## 📚 Projects
+- Username and password validation.
+- Limited login attempts.
+- Failed login attempt logging.
+- Basic authentication logic.
 
-| Project | Description |
-|---|---|
-| Coming Soon | More projects will be added here. |
+## Technologies
 
-## 🛠️ Technologies
 - Python 3
-- Linux
-- Git & GitHub
+- File Handling
+- Dictionaries
+- Loops and Conditional Statements
 
-## 🎯 Goals
-- Improve Python programming skills.
-- Learn problem-solving techniques.
-- Explore networking and cybersecurity.
-- Build useful Python tools.
+## Usage
 
-## 🚀 Getting Started
+Run the program:
 
-Clone this repository:
-git clone https://github.com/c0d3br34k4/python-projects.git
+python3 login.py
 
-Navigate into the directory:
-cd python_projects
 
-## 📌 Note
+Follow the prompts to enter your username and password.
 
-This repository is continuously updated as I learn and develop new projects.
+## Learning Objectives
 
-## 📫 Connect
+- Python dictionaries
+- User input handling
+- Conditional statements
+- Loops
+- File handling
 
-GitHub: https://github.com/c0d3br34k4
-⭐ Thanks for visiting my repository!
+## Disclaimer
+
+This is an educational project and is not intended for production authentication.
+
+⭐ More Python projects coming soon!
